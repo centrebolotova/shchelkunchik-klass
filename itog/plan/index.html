@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Щелкунчик: план и покупки</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf7f0,#140a0c);--ink:light-dark(#2a1316,#f3e9e0);--mut:light-dark(#6d5457,#c3aeb0);--red:#8e1426;--red2:#5c0b18;--gold:#c99a2e;--gold2:light-dark(#9a7116,#e2be62);--card:light-dark(#fff,#211215);--line:light-dark(#ead9c8,#3a2226);--alt:light-dark(#f4ece0,#1b0e11);--yel:light-dark(#fff3b8,#4a3f10)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Prata,Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0 0 .45em}
+h2{font-size:clamp(26px,3.6vw,38px);color:light-dark(var(--red),#e9a0aa)}
+h3{font-size:20px;margin-top:20px}
+a{color:var(--gold2)}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.alt{background:var(--alt)}
+.wrap{max-width:1100px;margin:0 auto}
+.hero{background:radial-gradient(120% 90% at 70% 0,#b3213a 0,var(--red) 40%,var(--red2) 100%);color:#fbefe0}
+.hero h1{font-size:clamp(32px,5vw,50px);color:#fff}
+.hero p{color:#f4dccf;max-width:40em}
+.kick{font-family:Prata,serif;color:var(--gold);font-size:18px;margin-bottom:8px}
+.back{color:#fbefe0;font-size:14px}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px}
+.sum div{background:#ffffff14;border:1px solid #ffffff2a;border-radius:12px;padding:14px 16px}
+.sum b{display:block;font-family:Prata,serif;font-size:28px;color:#fff;font-weight:400}
+.sum span{font-size:14px;color:#f4dccf}
+.nav{position:sticky;top:0;z-index:5;background:var(--red2);display:flex;gap:4px;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+.nav a{color:#f6e3c8;text-decoration:none;white-space:nowrap;font-size:14px;padding:6px 12px;border-radius:99px}
+.nav a:hover{background:#ffffff1c}
+.step{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start}
+.num{width:56px;height:56px;border-radius:50%;background:var(--gold);color:#2a1316;display:grid;place-items:center;font:28px Prata,serif}
+.when{display:inline-block;font-size:13px;font-weight:600;color:var(--gold2);border:1px solid var(--gold);border-radius:99px;padding:2px 10px;margin-bottom:8px}
+.yel{background:var(--yel);padding:0 4px;border-radius:3px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:15px}
+td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.g td{background:var(--red);color:#fff;font-family:Prata,serif;font-size:17px;border:0}
+tr.home td,tr.opt td{color:var(--mut)}
+.why{font-size:13px;color:var(--mut)}
+.tg{font-size:11px;font-weight:600;border-radius:99px;padding:1px 8px;white-space:nowrap;vertical-align:1px}
+.tg.h{background:light-dark(#e7eefc,#1e2a44);color:light-dark(#2d4f8f,#9fb9ee)}
+.tg.o{background:light-dark(#eee,#333);color:var(--mut)}
+tfoot td{font-weight:800;background:var(--alt)}
+.tablewrap{overflow-x:auto;border-radius:12px;box-shadow:0 6px 24px #0000000f}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card b{display:block;font-family:Prata,serif;font-weight:400;font-size:18px;margin-bottom:4px}
+.card ul{margin:6px 0 0;padding-left:18px}
+.ev{display:grid;gap:10px;margin-top:12px}
+.ev div{display:grid;grid-template-columns:110px 1fr;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.ev b{font-family:Prata,serif;font-weight:400;color:var(--gold2)}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:99px;margin:6px 8px 6px 0}
+.btn.s{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-top:16px}
+.thumbs figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px}
+.thumbs img{width:100%;height:150px;object-fit:contain;display:block;background:#fff;border-radius:4px}
+.thumbs figcaption{font-size:12px;color:var(--mut);margin-top:4px;line-height:1.3}
+ol.mount li{margin-bottom:8px}
+.foot{font-size:13px;color:var(--mut)}
+@media (max-width:640px){.step{grid-template-columns:1fr}.num{width:44px;height:44px;font-size:22px}.ev div{grid-template-columns:1fr;gap:2px}td{padding:8px}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="wrap">
+ <a class="back" href="../">← к итоговому варианту</a>
+ <div class="kick" style="margin-top:14px">Кабинет Щелкунчика</div>
+ <h1>План, покупки и макеты</h1>
+ <p>Всё по шагам: что заказать сегодня (со ссылками), что найти бесплатно, что распечатать, что делать по вечерам и в каком порядке собрать класс. Ориентир — до <span class="yel" style="color:#2a1316">19 декабря</span>: это срок из положений, если у вас своя дата, просто сдвиньте.</p>
+ <div class="sum">
+  <div><b>7 303 ₽</b><span>нужно купить в любом случае</span></div>
+  <div><b>+ 5 557 ₽</b><span>если дома и в школе нет ёлки, красок и инструментов</span></div>
+  <div><b>18 листов</b><span>макеты для печати: фигурки, циферблат, бирка, афиша, следы</span></div>
+ </div>
+</div></header>
+<nav class="nav">
+ <a href="#s1">1. Замеры</a><a href="#s2">2. Заказать</a><a href="#s3">3. Бесплатное</a><a href="#s4">4. Печать</a><a href="#s5">5. Вечера дома</a><a href="#s6">6. С детьми</a><a href="#s7">7. Монтаж</a>
+</nav>
+
+<section class="band" id="s1"><div class="wrap step">
+ <div class="num">1</div><div>
+ <span class="when">сегодня, 10 минут</span>
+ <h2>Замерить кабинет</h2>
+ <p>От этих цифр зависит, сколько плёнки и бумаги брать. В списке ниже всё посчитано на обычный класс; если цифры сильно отличаются, поправьте количество.</p>
+ <div class="cards">
+  <div class="card"><b>Дверь</b>Ширина и высота полотна. Посчитано на 80–90 × 200 см: одного рулона плёнки 10 м хватает с запасом.</div>
+  <div class="card"><b>Доска</b>Ширина вместе с крыльями. Посчитано на 3 м: 4 рулона креповой бумаги на ламбрекен и две кулисы.</div>
+  <div class="card"><b>Угол под фотозону</b>Нужно свободное место примерно 1,5 × 1 м: камин 100 см, часы 40 см, король сбоку.</div>
+  <div class="card"><b>Место для Щелкунчика</b>Стена у двери с той стороны, куда дверь <u>не</u> открывается. Рядом место под ёлку 120 см.</div>
+ </div>
+</div></div></section>
+
+<section class="band alt" id="s2"><div class="wrap step">
+ <div class="num">2</div><div>
+ <span class="when">сегодня — привезут к 6–7 декабря</span>
+ <h2>Заказать одной корзиной на Wildberries</h2>
+ <p>Всё ниже — товары с хорошим рейтингом, цены на 3 декабря (на WB они немного гуляют). Серым — то, что, скорее всего, уже есть дома или в школе: проверьте перед заказом.</p>
+ <div class="tablewrap"><table>
+  <tbody><tr class="g"><td colspan="4">Дверь-подарок и ёлка</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/1624314731/detail.aspx" target="_blank" rel="noopener">Плёнка матовая красная, 0,57 × 10 м</a> <div class="why">обтянуть дверь: 4 полосы по 2 м</div></td><td class="n">589 ₽</td><td class="n">1</td><td class="n">589 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/14186677/detail.aspx" target="_blank" rel="noopener">Лента атласная золотистая 10 см, 45 м</a> <div class="why">крест на двери, бант, банты на ёлку</div></td><td class="n">517 ₽</td><td class="n">1</td><td class="n">517 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/49859001/detail.aspx" target="_blank" rel="noopener">Бант подарочный большой</a> <div class="why">центр «подарка»</div></td><td class="n">416 ₽</td><td class="n">1</td><td class="n">416 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/451284868/detail.aspx" target="_blank" rel="noopener">Краска-аэрозоль золото, 520 мл</a> <div class="why">орехи, маятник, орех Кракатук</div></td><td class="n">310 ₽</td><td class="n">1</td><td class="n">310 ₽</td></tr><tr class="home"><td><a href="https://www.wildberries.ru/catalog/490775996/detail.aspx" target="_blank" rel="noopener">Ёлка искусственная 120 см</a> <span class="tg h">если нет дома</span><div class="why">у двери; если в школе нет своей</div></td><td class="n">1 213 ₽</td><td class="n">1</td><td class="n">1 213 ₽</td></tr><tr class="opt"><td><a href="https://www.wildberries.ru/catalog/1800065239/detail.aspx" target="_blank" rel="noopener">Хвойная гирлянда 10 м с огоньками</a> <span class="tg o">по желанию</span><div class="why">по краю проёма, по желанию</div></td><td class="n">679 ₽</td><td class="n">1</td><td class="n">679 ₽</td></tr><tr class="g"><td colspan="4">Щелкунчик, камин, часы</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/570088378/detail.aspx" target="_blank" rel="noopener">Гирлянда на батарейках, тёплый свет, 10 м</a> <div class="why">«огонь» в камине</div></td><td class="n">345 ₽</td><td class="n">1</td><td class="n">345 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/38273883/detail.aspx" target="_blank" rel="noopener">Акрил золотой металлик Гамма, 75 мл</a> <div class="why">пуговицы, галуны, уголки часов</div></td><td class="n">217 ₽</td><td class="n">1</td><td class="n">217 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/1848040128/detail.aspx" target="_blank" rel="noopener">Мех искусственный, лента</a> <div class="why">борода и усы Щелкунчика</div></td><td class="n">209 ₽</td><td class="n">1</td><td class="n">209 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/271402010/detail.aspx" target="_blank" rel="noopener">Шнур люрекс золотой</a> <div class="why">галуны, подхваты занавеса, петли</div></td><td class="n">397 ₽</td><td class="n">1</td><td class="n">397 ₽</td></tr><tr class="home"><td><a href="https://www.wildberries.ru/catalog/176853716/detail.aspx" target="_blank" rel="noopener">Акриловые краски TAIR, 8 × 100 мл</a> <span class="tg h">если нет дома</span><div class="why">мундир, сапоги, часы; если нет дома</div></td><td class="n">1 835 ₽</td><td class="n">1</td><td class="n">1 835 ₽</td></tr><tr class="home"><td><a href="https://www.wildberries.ru/catalog/531306784/detail.aspx" target="_blank" rel="noopener">Фанера 40 × 40 см, 4 мм, 5 листов</a> <span class="tg h">если нет дома</span><div class="why">основание Щелкунчика; или обрезок ДСП</div></td><td class="n">643 ₽</td><td class="n">1</td><td class="n">643 ₽</td></tr><tr class="opt"><td><a href="https://www.wildberries.ru/catalog/332853618/detail.aspx" target="_blank" rel="noopener">Самоклеящаяся плёнка «кирпич»</a> <span class="tg o">по желанию</span><div class="why">камин, если не рисовать кирпичи</div></td><td class="n">337 ₽</td><td class="n">1</td><td class="n">337 ₽</td></tr><tr class="g"><td colspan="4">Мышиный король</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/708052204/detail.aspx" target="_blank" rel="noopener">Эмаль-аэрозоль светло-серая</a> <div class="why">головы из бутылок</div></td><td class="n">261 ₽</td><td class="n">1</td><td class="n">261 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/1292493804/detail.aspx" target="_blank" rel="noopener">Габардин 1 м — выбрать чёрный</a> <div class="why">платье</div></td><td class="n">298 ₽</td><td class="n">1</td><td class="n">298 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/1292493804/detail.aspx" target="_blank" rel="noopener">Габардин 1 м — выбрать синий</a> <div class="why">плащ</div></td><td class="n">298 ₽</td><td class="n">1</td><td class="n">298 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/26724195/detail.aspx" target="_blank" rel="noopener">Фатин фиолетовый</a> <div class="why">рукава и юбка</div></td><td class="n">440 ₽</td><td class="n">1</td><td class="n">440 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/224399844/detail.aspx" target="_blank" rel="noopener">Тесьма серебряная 12 мм, 10 м</a> <div class="why">отделка юбки, полоса на короне</div></td><td class="n">428 ₽</td><td class="n">1</td><td class="n">428 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/37258639/detail.aspx" target="_blank" rel="noopener">Картон цветной А3, 8 цветов</a> <div class="why">уши, короны, трефы, следы, норка, стрелки</div></td><td class="n">227 ₽</td><td class="n">2 шт.</td><td class="n">454 ₽</td></tr><tr class="g"><td colspan="4">Занавес и снежинки-балерины</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/11518913/detail.aspx" target="_blank" rel="noopener">Креповая бумага красная 50 × 250 см</a> <div class="why">ламбрекен и две кулисы</div></td><td class="n">245 ₽</td><td class="n">4 шт.</td><td class="n">980 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/2034393948/detail.aspx" target="_blank" rel="noopener">Фольговый занавес золотой (на бахрому)</a> <div class="why">разрезать на полосу-бахрому</div></td><td class="n">541 ₽</td><td class="n">1</td><td class="n">541 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/399181241/detail.aspx" target="_blank" rel="noopener">Картон белый А4, 50 листов</a> <div class="why">балерины, циферблат, бирка</div></td><td class="n">232 ₽</td><td class="n">1</td><td class="n">232 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/205503267/detail.aspx" target="_blank" rel="noopener">Леска прозрачная 0,5 мм, 100 м</a> <div class="why">подвес балерин, страховка Щелкунчика</div></td><td class="n">158 ₽</td><td class="n">1</td><td class="n">158 ₽</td></tr><tr class="need"><td><a href="https://www.wildberries.ru/catalog/1581413540/detail.aspx" target="_blank" rel="noopener">Крючки самоклеящиеся, 10 шт.</a> <div class="why">леска под потолком, Щелкунчик к стене</div></td><td class="n">213 ₽</td><td class="n">1</td><td class="n">213 ₽</td></tr><tr class="g"><td colspan="4">Инструменты — если нет дома</td></tr><tr class="home"><td><a href="https://www.wildberries.ru/catalog/91867558/detail.aspx" target="_blank" rel="noopener">Клеевой пистолет 7 мм</a> <span class="tg h">если нет дома</span><div class="why"></div></td><td class="n">335 ₽</td><td class="n">1</td><td class="n">335 ₽</td></tr><tr class="home"><td><a href="https://www.wildberries.ru/catalog/26579936/detail.aspx" target="_blank" rel="noopener">Стержни 7 мм, 58 шт.</a> <span class="tg h">если нет дома</span><div class="why"></div></td><td class="n">472 ₽</td><td class="n">1</td><td class="n">472 ₽</td></tr><tr class="home"><td><a href="https://www.wildberries.ru/catalog/421819574/detail.aspx" target="_blank" rel="noopener">Скотч двусторонний 50 мм × 10 м</a> <span class="tg h">если нет дома</span><div class="why">плёнка на дверь, следы</div></td><td class="n">127 ₽</td><td class="n">2 шт.</td><td class="n">254 ₽</td></tr><tr class="home"><td><a href="https://www.wildberries.ru/catalog/224861621/detail.aspx" target="_blank" rel="noopener">Скотч малярный 48 мм × 50 м</a> <span class="tg h">если нет дома</span><div class="why">занавес к стене, не портит краску</div></td><td class="n">168 ₽</td><td class="n">1</td><td class="n">168 ₽</td></tr><tr class="home"><td><a href="https://www.wildberries.ru/catalog/348287152/detail.aspx" target="_blank" rel="noopener">Ножи канцелярские 18 мм, 3 шт.</a> <span class="tg h">если нет дома</span><div class="why"></div></td><td class="n">142 ₽</td><td class="n">1</td><td class="n">142 ₽</td></tr><tr class="home"><td><a href="https://www.wildberries.ru/catalog/439000421/detail.aspx" target="_blank" rel="noopener">Кисти для акрила, набор</a> <span class="tg h">если нет дома</span><div class="why"></div></td><td class="n">495 ₽</td><td class="n">1</td><td class="n">495 ₽</td></tr></tbody>
+  <tfoot>
+   <tr><td>Нужно в любом случае</td><td></td><td></td><td class="n">7 303 ₽</td></tr>
+   <tr><td>Если нет дома</td><td></td><td></td><td class="n">5 557 ₽</td></tr>
+   <tr><td>По желанию</td><td></td><td></td><td class="n">1 016 ₽</td></tr>
+  </tfoot>
+ </table></div>
+ <h3>Если на что-то не хватит времени — готовые замены</h3>
+ <ul><li><a href="https://www.wildberries.ru/catalog/190116111/detail.aspx" target="_blank" rel="noopener">Наклейки на окна «Балерины и снежинки»</a> — 286 ₽, вместо вырезания балерин на окна</li><li><a href="https://www.wildberries.ru/catalog/2236232676/detail.aspx" target="_blank" rel="noopener">Баннер на дверь 90 × 200 «Щелкунчик»</a> — 1 077 ₽, вместо упаковки двери</li><li><a href="https://www.wildberries.ru/catalog/482631800/detail.aspx" target="_blank" rel="noopener">Коробки картонные 5 шт.</a> — 489 ₽, если бесплатных коробок не найдётся</li></ul>
+</div></div></section>
+
+<section class="band" id="s3"><div class="wrap step">
+ <div class="num">3</div><div>
+ <span class="when">пока едет заказ, 3–6 декабря</span>
+ <h2>Собрать бесплатное</h2>
+ <div class="cards">
+  <div class="card"><b>Картонные трубы</b>Для ног и корпуса Щелкунчика: 2 трубы диаметром 10–15 см и длиной 60–70 см, одна потолще. Спросить в магазине линолеума и ковролина (втулки от рулонов отдают даром), в строительном — трубы для бетона.</div>
+  <div class="card"><b>Коробки</b>3–4 крупные на камин (от техники или переездные) и одна высокая узкая на часы (от зеркала, гладильной доски). Магазины техники и мебели обычно отдают.</div>
+  <div class="card"><b>Бутылки</b>Три пластиковые 1,5–2 л на головы короля и одна 5 л на корпус. Снять этикетки, вымыть.</div>
+  <div class="card"><b>Мелочи</b><ul><li>втулки от туалетной бумаги — по одной на каждого ребёнка;</li><li>грецкие орехи — 15–20 шт.;</li><li>песок или бутылки с водой — утяжелить Щелкунчика;</li><li>вата, старые газеты на папье-маше;</li><li>белая офисная бумага на снежинки.</li></ul></div>
+ </div>
+</div></div></section>
+
+<section class="band alt" id="s4"><div class="wrap step">
+ <div class="num">4</div><div>
+ <span class="when">в любой день, 20 минут</span>
+ <h2>Распечатать макеты</h2>
+ <p>Один PDF, 18 листов А4. Печатать в масштабе 100% («реальный размер»). Фигурки над доской на А4 выходят около 26 см; если хочется крупнее, 35–40 см, распечатать эти 5 листов на А3 в копицентре. Афишу тоже лучше на А3.</p>
+ <a class="btn" href="makety-shchelkunchik.pdf" target="_blank">Открыть макеты (PDF)</a>
+ <a class="btn s" href="makety-shchelkunchik.pdf" download>Скачать</a>
+ <div class="thumbs"><figure><img src="img/m02.jpg" alt="Бирка на дверь" loading="lazy"><figcaption>2. Бирка на дверь</figcaption></figure><figure><img src="img/m03.jpg" alt="Афиша над доской" loading="lazy"><figcaption>3. Афиша над доской</figcaption></figure><figure><img src="img/m04.jpg" alt="Табличка у норки" loading="lazy"><figcaption>4. Табличка у норки</figcaption></figure><figure><img src="img/m05.jpg" alt="Норка: арка и дверца" loading="lazy"><figcaption>5. Норка: арка и дверца</figcaption></figure><figure><img src="img/m06.jpg" alt="Циферблат, половина 1" loading="lazy"><figcaption>6. Циферблат, половина 1</figcaption></figure><figure><img src="img/m07.jpg" alt="Циферблат, половина 2" loading="lazy"><figcaption>7. Циферблат, половина 2</figcaption></figure><figure><img src="img/m08.jpg" alt="Стрелки, маятник, сова" loading="lazy"><figcaption>8. Стрелки, маятник, сова</figcaption></figure><figure><img src="img/m09.jpg" alt="Мышиные следы" loading="lazy"><figcaption>9. Мышиные следы</figcaption></figure><figure><img src="img/m10.jpg" alt="Короны и трефы" loading="lazy"><figcaption>10. Короны и трефы</figcaption></figure><figure><img src="img/m11.jpg" alt="Балерины" loading="lazy"><figcaption>11. Балерины</figcaption></figure><figure><img src="img/m12.jpg" alt="Снежинка-пачка" loading="lazy"><figcaption>12. Снежинка-пачка</figcaption></figure><figure><img src="img/m13.jpg" alt="Щелкунчик" loading="lazy"><figcaption>13. Щелкунчик</figcaption></figure><figure><img src="img/m14.jpg" alt="Мари" loading="lazy"><figcaption>14. Мари</figcaption></figure><figure><img src="img/m15.jpg" alt="Дроссельмейер" loading="lazy"><figcaption>15. Дроссельмейер</figcaption></figure><figure><img src="img/m16.jpg" alt="Фея Драже" loading="lazy"><figcaption>16. Фея Драже</figcaption></figure><figure><img src="img/m17.jpg" alt="Мышиный король" loading="lazy"><figcaption>17. Мышиный король</figcaption></figure><figure><img src="img/m18.jpg" alt="Щелкунчик на втулку" loading="lazy"><figcaption>18. Щелкунчик на втулку</figcaption></figure></div>
+</div></div></section>
+
+<section class="band" id="s5"><div class="wrap step">
+ <div class="num">5</div><div>
+ <span class="when">7–16 декабря, 7 вечеров по 1,5–2 часа</span>
+ <h2>Делаем дома по вечерам</h2>
+ <p>Порядок выбран так, чтобы краска и клей успевали сохнуть: пока одно сохнет, делается другое. Подробные инструкции к каждой вещи — на странице <a href="../">итогового варианта</a>.</p>
+ <div class="ev">
+  <div><b>Вечер 1</b><span>Отрезать верх у трёх бутылок, покрасить серым аэрозолем на балконе — сохнут до завтра. Склеить каркас камина из коробок. Начать орех Кракатук: надуть шарик, первый слой папье-маше.</span></div>
+  <div><b>Вечер 2</b><span>Король: глаза, брови, носы, уши из картона, корона и трефы по макету. Камин: полка, кирпичи (плёнка или маркер по линейке, кирпич 20 × 7 см со сдвигом в ряду). Второй слой на орех.</span></div>
+  <div><b>Вечер 3</b><span>Король: обтянуть корпус чёрной тканью, юбка из фатина с серебряной тесьмой, синий плащ, жабо из стаканчиков, три головы веером. Готов.</span></div>
+  <div><b>Вечер 4</b><span>Часы: корпус из высокой коробки, фронтон, покраска. Циферблат: склеить две половины, наклеить на картон, стрелки на 12, маятник в золотой фольге, сова сверху.</span></div>
+  <div><b>Вечер 5</b><span>Щелкунчик: ноги-трубы на основание (клеевой пистолет), в низ ног песок, корпус, голова, кивер, руки. Покрыть белым грунтом или первым слоем краски.</span></div>
+  <div><b>Вечер 6</b><span>Щелкунчик: покраска — чёрные сапоги, синие брюки, красный мундир, лицо. Пока сохнет — вырезать и раскрасить 5 фигурок над доской по макетам.</span></div>
+  <div><b>Вечер 7</b><span>Щелкунчик: золотые пуговицы и галуны, борода и усы из меха. Орех Кракатук покрасить золотом. Норка, табличка, мышиные следы. Покрасить грецкие орехи и привязать петли.</span></div>
+ </div>
+</div></div></section>
+
+<section class="band alt" id="s6"><div class="wrap step">
+ <div class="num">6</div><div>
+ <span class="when">1–2 урока технологии или классный час</span>
+ <h2>С детьми на уроке</h2>
+ <div class="cards">
+  <div class="card"><b>Снежинки-балерины</b>Каждому лист с балеринами (макет 11) и квадрат тонкой бумаги на снежинку (схема — макет 12). Вырезать, надеть снежинку как пачку, подписать имя на обороте.</div>
+  <div class="card"><b>Щелкунчики на ёлку</b>Полоса-одёжка с макета 18 оборачивается вокруг втулки, сверху петелька из золотого шнура. По одному на каждого — все висят на ёлке у двери.</div>
+  <div class="card"><b>Золотые орехи</b>Если орехи красить с детьми — только кистью и акрилом в классе, аэрозолем лучше дома заранее.</div>
+ </div>
+</div></div></section>
+
+<section class="band" id="s7"><div class="wrap step">
+ <div class="num">7</div><div>
+ <span class="when">17–18 декабря, 3–4 часа, лучше вдвоём</span>
+ <h2>Монтаж в классе</h2>
+ <p>Порядок — сверху вниз и от дальней стены к двери, чтобы не ходить по уже поставленному.</p>
+ <ol class="mount">
+  <li><b>Потолок.</b> Крючки на клейкой основе по краям класса, между ними леска. Балерин подвесить на разной высоте, не ниже 2 м над проходами.</li>
+  <li><b>Доска.</b> Ламбрекен из креповой бумаги волнами сверху, малярным скотчем. Кулисы по бокам, подхват золотым шнуром. Бахрома по низу ламбрекена. Фигурки в ряд над доской, афиша по центру. Проверить, что доска свободна для записи.</li>
+  <li><b>Угол-фотозона.</b> Камин к стене, в топку гирлянду на батарейках и бумажные дрова. Часы рядом, король у камина. На полку хвойную ветку и чулки. Норка у плинтуса, от неё следы к камину.</li>
+  <li><b>Ёлка</b> у двери на крестовине: Щелкунчики детей, золотые орехи, красные банты из ленты.</li>
+  <li><b>Щелкунчик</b> вплотную к стене за ёлкой или рядом, со стороны, куда дверь не открывается. Верх привязать леской к крючку на стене.</li>
+  <li><b>Дверь — последней.</b> Плёнку полосами сверху вниз на двусторонний скотч, ручку обойти вырезом. Ленту крест-накрест, бант на пересечение, бирка (макет 2). Дверь должна свободно открываться и закрываться.</li>
+ </ol>
+ <p class="foot">Безопасность: никаких розеток и нагревателей — все гирлянды на батарейках. Ничего объёмного на самой двери и на пути выхода. Бутылки и трубы стоят на полу, падать нечему.</p>
+</div></div></section>
+<footer class="band alt"><div class="wrap foot">Цены и наличие — Wildberries на 3 декабря 2026 года, могут меняться. Размеры примерные, подгоняйте под свой кабинет.</div></footer>
+</body>
+</html>
